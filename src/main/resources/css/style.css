@@ -1,0 +1,55 @@
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom right, #0f172a, #1e293b);
+}
+
+.title-label {
+    -fx-font-size: 36px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #f8fafc;
+}
+
+.subtitle-label {
+    -fx-font-size: 18px;
+    -fx-text-fill: #cbd5e1;
+}
+
+.progress-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #93c5fd;
+}
+
+.question-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #e2e8f0;
+}
+
+.options-container {
+    -fx-background-color: rgba(148, 163, 184, 0.12);
+    -fx-background-radius: 16px;
+    -fx-padding: 20px;
+}
+
+.option-radio {
+    -fx-font-size: 16px;
+    -fx-text-fill: #e2e8f0;
+}
+
+.primary-button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: 700;
+    -fx-padding: 12px 24px;
+    -fx-background-radius: 12px;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.result-label {
+    -fx-font-size: 22px;
+    -fx-text-fill: #f8fafc;
+    -fx-font-weight: 700;
+}
